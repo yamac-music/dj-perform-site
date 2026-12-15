@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DJ Performance Mode for Mobile | iPhone を DJ コントローラーとして使えます</title>
+<meta name="claude:search" content="iPhone アプリで PC の rekordbox を操作する DJ コントローラーアプリの紹介ページ。縦向きの 2ch ミキサーと横向きの 2 デッキ画面のスクリーンショット、つながり方、動作環境、ベータ版の入手、サポートとプライバシーポリシーを載せる。白地にオレンジのボタンの落ち着いた製品サイト。">
+<meta name="description" content="手持ちの iPhone から PC の rekordbox を指で操作できるアプリです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dads/dads-tokens.css">
+<link rel="stylesheet" href="dads/dads-global.css">
+<link rel="stylesheet" href="dads/components/button/button.css">
+<link rel="stylesheet" href="dads/components/description-list/description-list.css">
+<link rel="stylesheet" href="dads/extras/page.css">
+<link rel="stylesheet" href="common.css">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+</head>
+<body>
+
+<header class="x-header">
+  <div class="x-container x-header__inner">
+    <a class="x-header__name" href="./">DJ Perform</a>
+    <nav aria-label="サイト内">
+      <ul class="x-header__nav">
+        <li><a href="support.html">サポート</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="x-section">
+    <div class="x-container x-stack" data-gap="40">
+      <div class="x-stack x-prose" data-gap="24">
+        <h1 class="x-hero__title">iPhone を <wbr>DJ&nbsp;コントローラー<wbr>として使えます</h1>
+        <p class="x-hero__lead">手持ちの iPhone から PC の rekordbox を指で操作できます。</p>
+        <div class="x-cluster">
+          <a class="dads-button" data-size="lg" data-type="solid-fill" href="#get">ベータ版を試す</a>
+        </div>
+      </div>
+      <img class="shot" src="img/landscape.png" width="1688" height="780" alt="横向きの画面。左右に 2 つのデッキ、中央にミキサー">
+    </div>
+  </section>
+
+  <section class="x-section" data-bg="gray">
+    <div class="x-container x-stack" data-gap="40">
+      <h2 class="block__title">縦向きはミキサー、<wbr>横向きは&nbsp;2&nbsp;デッキの<wbr>画面です</h2>
+      <div class="rotate">
+        <img class="shot rotate__portrait" src="img/portrait.png" width="780" height="1688" alt="縦向きの画面。2 チャンネルのミキサーとクロスフェーダー">
+        <svg class="rotate__turn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 24a16 16 0 0 1 28.3-10.2"/><path d="M37 6v8h-8"/>
+          <path d="M40 24a16 16 0 0 1-28.3 10.2"/><path d="M11 42v-8h8"/>
+        </svg>
+        <img class="shot" src="img/landscape.png" width="1688" height="780" alt="横向きの画面。ホットキューのパッド、テンポ、CUE と再生">
+      </div>
+    </div>
+  </section>
+
+  <section class="x-section">
+    <div class="x-container x-stack" data-gap="40">
+      <h2 class="block__title">両手で<wbr>つまみと<wbr>フェーダーを<wbr>同時に<wbr>動かせます</h2>
+      <div class="parts">
+        <img class="shot parts__mixer" src="img/mixer.png" width="386" height="682" alt="EQ のつまみ、チャンネルフェーダー、クロスフェーダー">
+        <img class="shot" src="img/pads.png" width="618" height="228" alt="CUE と再生のボタン、8 つのホットキューのパッド">
+      </div>
+    </div>
+  </section>
+
+  <section class="x-section" data-bg="gray">
+    <div class="x-container x-stack" data-gap="40">
+      <h2 class="block__title">QR&nbsp;を<wbr>読むと<wbr>つながります</h2>
+      <ol class="flow" aria-label="つながり方">
+        <li class="flow__node">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true">
+            <rect x="18" y="6" width="28" height="52" rx="5"/><path d="M28 51h8" stroke-linecap="round"/>
+            <rect x="24" y="18" width="7" height="7"/><rect x="33" y="18" width="7" height="7"/><rect x="24" y="27" width="7" height="7"/><path d="M34 28h5v5h-5z" fill="currentColor"/>
+          </svg>
+          iPhone
+        </li>
+        <li class="flow__link" aria-label="同じ Wi-Fi">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 20h26"/><path d="M26 13l7 7-7 7"/>
+          </svg>
+          Wi-Fi
+        </li>
+        <li class="flow__node">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true">
+            <rect x="8" y="12" width="48" height="32" rx="3"/><path d="M4 52h56" stroke-linecap="round"/>
+            <rect x="44" y="36" width="8" height="4" fill="currentColor" stroke="none"/>
+          </svg>
+          PC
+        </li>
+        <li class="flow__link" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 20h26"/><path d="M26 13l7 7-7 7"/>
+          </svg>
+        </li>
+        <li class="flow__node">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+            <circle cx="20" cy="32" r="13"/><circle cx="20" cy="32" r="3"/>
+            <circle cx="44" cy="32" r="13"/><circle cx="44" cy="32" r="3"/>
+          </svg>
+          rekordbox
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="x-section">
+    <div class="x-container"><div class="x-stack x-prose" data-gap="24">
+      <h2 class="block__title">動作環境</h2>
+      <dl class="dads-description-list">
+        <div class="dads-description-list__item">
+          <dt>iPhone</dt>
+          <dd>iOS 16 以降</dd>
+        </div>
+        <div class="dads-description-list__item">
+          <dt>PC</dt>
+          <dd>Windows 10 / 11（Mac は準備中）</dd>
+        </div>
+        <div class="dads-description-list__item">
+          <dt>rekordbox</dt>
+          <dd>rekordbox 7（無料プランで動きます）</dd>
+        </div>
+        <div class="dads-description-list__item">
+          <dt>つなぎ方</dt>
+          <dd>USB ケーブル、または同じ Wi-Fi</dd>
+        </div>
+      </dl>
+    </div></div>
+  </section>
+
+  <section class="x-section" data-bg="key" id="get">
+    <div class="x-container"><div class="x-stack x-prose" data-gap="24">
+      <h2 class="block__title">ベータ版の<wbr>入手</h2>
+      <p>iPhone のアプリは TestFlight で配ります。PC 用の DJ Perform Bridge はこのページから配ります。</p>
+      <div class="x-cluster">
+        <a class="dads-button" data-size="lg" data-type="outline" href="#">TestFlight を開く</a>
+        <a class="dads-button" data-size="lg" data-type="outline" href="#">DJ Perform Bridge（Windows）</a>
+      </div>
+    </div></div>
+  </section>
+</main>
+
+<footer class="x-footer">
+  <div class="x-container">
+    <ul class="x-footer__links">
+      <li><a href="support.html">サポート</a></li>
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+    </ul>
+    <p>本アプリは個人が作った非公式のツールです。AlphaTheta 株式会社とは関係ありません。rekordbox は AlphaTheta 株式会社の商標です。</p>
+    <p>デザインは<a href="https://design.digital.go.jp/dads/">デジタル庁デザインシステム</a>の色・文字・部品に沿って作成しています。© YamaC</p>
+  </div>
+</footer>
+
+</body>
+</html>

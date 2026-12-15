@@ -1,0 +1,102 @@
+/* プロダクトページ共通の補助。DADS のトークンと段階に沿う（クラスに dads- は付けない） */
+
+/* キーカラーはアプリの CUE と同じオレンジ */
+:root {
+  --color-key-50: var(--color-primitive-orange-50);
+  --color-key-100: var(--color-primitive-orange-100);
+  --color-key-200: var(--color-primitive-orange-200);
+  --color-key-300: var(--color-primitive-orange-300);
+  --color-key-400: var(--color-primitive-orange-400);
+  --color-key-500: var(--color-primitive-orange-500);
+  --color-key-600: var(--color-primitive-orange-600);
+  --color-key-700: var(--color-primitive-orange-700);
+  --color-key-800: var(--color-primitive-orange-800);
+  --color-key-900: var(--color-primitive-orange-900);
+  --color-key-1000: var(--color-primitive-orange-1000);
+  --color-key-1100: var(--color-primitive-orange-1100);
+  --color-key-1200: var(--color-primitive-orange-1200);
+}
+
+* { min-width: 0; }
+body { overflow-x: clip; }
+
+.shot { display: block; width: 100%; height: auto; border-radius: 1rem; }
+
+/* 見出し 1 行と画像だけのブロック */
+.block__title {
+  margin: 0;
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.5;
+}
+@media (min-width: 48rem) {
+  .block__title { font-size: 2.25rem; line-height: 1.4; }
+}
+
+/* 縦と横 */
+.rotate {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+.rotate__portrait { max-width: 15rem; margin-inline: auto; }
+.rotate__turn { justify-self: center; width: 3rem; height: 3rem; color: var(--color-neutral-solid-gray-800); }
+@media (min-width: 48rem) {
+  .rotate { grid-template-columns: minmax(0, 15rem) 3rem minmax(0, 1fr); gap: 2.5rem; }
+  .rotate__portrait { margin: 0; }
+}
+
+/* 触れるもの */
+.parts {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  align-items: end;
+}
+.parts__mixer { max-width: 20rem; margin-inline: auto; }
+@media (min-width: 48rem) {
+  .parts { grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 2.5rem; }
+  .parts__mixer { margin: 0; }
+}
+
+/* つながり方 */
+.flow {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  justify-items: center;
+}
+.flow__node {
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--color-neutral-solid-gray-900);
+}
+.flow__node svg { width: 5rem; height: 5rem; color: var(--color-neutral-solid-gray-800); }
+.flow__link { display: grid; justify-items: center; gap: 0.25rem; color: var(--color-neutral-solid-gray-600); }
+.flow__link svg { width: 2.5rem; height: 2.5rem; transform: rotate(90deg); }
+@media (min-width: 48rem) {
+  .flow { grid-template-columns: auto auto auto auto auto; align-items: center; justify-content: center; gap: 2.5rem; }
+  .flow__link svg { transform: none; }
+}
+
+/* 足元 */
+.x-footer p + p { margin-top: 0.5rem; }
+
+.block__sub {
+  margin: 0;
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+.nw { display: inline-block; }
+
+/* 見出しを文節で折り返す（対応ブラウザのみ） */
+.x-hero__title, .block__title { word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
