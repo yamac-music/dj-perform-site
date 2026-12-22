@@ -100,3 +100,10 @@ body { overflow-x: clip; }
 
 /* 見出しを文節で折り返す（対応ブラウザのみ） */
 .x-hero__title, .block__title { word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
+
+/* アプリ名とアイコン */
+.app-id { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.app-id__icon { flex: none; width: 4.5rem; height: 4.5rem; border-radius: 1rem; }
+@media (min-width: 48rem) { .app-id { flex-direction: row; align-items: center; gap: 1.5rem; } .app-id__icon { width: 6rem; height: 6rem; border-radius: 1.375rem; } }
+.x-header__name { display: inline-flex; align-items: center; gap: 0.5rem; }
+.x-header__icon { width: 2rem; height: 2rem; border-radius: 0.5rem; }
