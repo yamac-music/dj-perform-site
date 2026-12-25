@@ -11,6 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="dads/dads-tokens.css">
 <link rel="stylesheet" href="dads/dads-global.css">
+<link rel="stylesheet" href="dads/components/list/list.css">
 <link rel="stylesheet" href="dads/extras/page.css">
 <link rel="stylesheet" href="common.css?v=20261222">
 <link rel="icon" href="icon.png?v=20261222">
@@ -42,23 +43,32 @@
 
       <div class="x-stack" data-gap="16">
         <h2 class="block__sub">2. ローカルネットワークと USB</h2>
-        <p>同じネットワークにある利用者自身の PC のブリッジ、または USB ケーブルでつないだ PC のブリッジと通信して、つまみやボタンの操作を送ります。インターネット上のサーバーとは通信しません。</p>
+        <p>同じネットワークにある利用者自身の PC のブリッジ、または USB ケーブルでつないだ PC のブリッジと通信して、つまみやボタンの操作を送り、4 に書いた rekordbox の表示内容を受け取ります。インターネット上のサーバーとは通信しません。</p>
       </div>
 
       <div class="x-stack" data-gap="16">
-        <h2 class="block__sub">3. 端末の中に保存する情報</h2>
-        <p>次回すぐにつながるように、最後に接続した PC のアドレスと接続キーを iPhone の中だけに保存します。本アプリを削除すると消えます。</p>
+        <h2 class="block__sub">3. 端末と PC に保存する情報</h2>
+        <p>次回すぐにつながるように、最後に接続した PC のアドレスと接続キーを iPhone の中に保存します。iPhone のアプリを削除すると消えます。</p>
+        <p>PC では接続キーを <code>%LOCALAPPDATA%\DJMMobileBridge</code> フォルダに保存します。ブリッジを削除したあとも残るので、不要になったらこのフォルダを削除してください。</p>
       </div>
 
       <div class="x-stack" data-gap="16">
         <h2 class="block__sub">4. DJ Perform Bridge</h2>
-        <p>ブリッジは Windows の画面読み上げのしくみ（UI Automation）で rekordbox のつまみやボタンを操作します。曲のファイルやライブラリの中身を読み取ったり外部に送ったりすることはありません。</p>
+        <p>ブリッジは Windows の画面読み上げのしくみ（UI Automation）で rekordbox のつまみやボタンを操作します。rekordbox を見つけるために開いているウィンドウの名前を調べ、操作に必要な部品を探すために rekordbox の画面にある文字も調べます。</p>
+        <p>次の表示内容を読み取り、利用者自身の iPhone に送って画面に出します。</p>
+        <ul class="dads-list">
+          <li>デッキに読み込んだ曲の曲名、BPM、キー、経過時間、残り時間</li>
+          <li>テンポの値と範囲</li>
+          <li>ホットキューの有無と、パッドに表示された時刻やコメント</li>
+          <li>つまみ、フェーダー、ボタンの状態</li>
+        </ul>
+        <p>読み取った内容はファイルに保存せず、運営者にも送りません。音声ファイルや rekordbox のライブラリのデータは読み取りません。</p>
       </div>
 
       <div class="x-stack" data-gap="16">
         <h2 class="block__sub">5. お問い合わせ</h2>
         <p>このポリシーについてのお問い合わせは <a href="mailto:yamac.music@gmail.com">yamac.music@gmail.com</a> までお送りください。</p>
-        <p>制定日: 2026 年 12 月 8 日<br>改定日: 2026 年 12 月 15 日</p>
+        <p>制定日: 2026 年 12 月 8 日<br>改定日: 2026 年 12 月 26 日</p>
       </div>
     </div></div>
   </section>
@@ -69,6 +79,7 @@
     <ul class="x-footer__links">
       <li><a href="support.html">サポート</a></li>
       <li><a href="privacy.html">プライバシーポリシー</a></li>
+      <li><a href="terms.html">ブリッジの利用条件</a></li>
     </ul>
     <p>本アプリは個人が作った非公式のツールです。AlphaTheta 株式会社とは関係ありません。rekordbox は AlphaTheta 株式会社の商標です。</p>
     <p>デザインは<a href="https://design.digital.go.jp/dads/">デジタル庁デザインシステム</a>の色・文字・部品に沿って作成しています。© YamaC</p>
